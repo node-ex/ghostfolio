@@ -2,7 +2,7 @@
 
 # compiled output
 /out-tsc
-/tmp
+# /tmp
 
 # dependencies
 /node_modules
